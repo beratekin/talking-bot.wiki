@@ -10,6 +10,13 @@ Elderly loneliness is a significant problem in many parts of the world. Research
 ## Nasil arastirma yapildi
   * ChatGPT yaygin olarak kullanilmaya basladi ve basarili bir uygulama. Bizde bunu deneyerek basirli olup olmadigini test ettik. On ayarlar yaparak basirli bir sekilde surukleyici konusma yapilabilecegini gordduk.
   * Sonra ChatGPT de knusma ozelligi yoktu. Bir kac tane gelistirilmis uygulama denedik. talk-to-chatgpt chrome extension i basrili bulduk ve ayri open source idi. Onun uzeirine degisiklikleri eklemeye karar verdik
+### ChatGPT Kullanilan ozellikler
+* ChatGPT is an artificial intelligence chatbot developed by OpenAI
+### Talk-to-chatgpt kullanilan ozellikler
+* Talk to ChatGPT through your microphone and hear its responses with a voice. Uses speech recognition and text-to-speech technologies
+### Elevenlabs dan kullanilan ozellikler
+* The most realistic and versatile AI speech software
+
 ## Gelistime
   * Github da hesap actik
   * Open source uygulamayi actigimiz hesaba fork ettik.Fork githup i ozelligi ve bir kodu tamam kendine kopyalayip istigimiz degisikligi yapabiliyorsun
