@@ -45,3 +45,4 @@ Elderly loneliness is a significant problem in many parts of the world. Research
 * Call emergengy service
 * Do some activities Siri does
 * Develop wearable hardware or develop application for android or iphone watch.
+* Develop app for andriod or iphone
