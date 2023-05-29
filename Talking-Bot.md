@@ -39,6 +39,7 @@ Elderly loneliness is a significant problem in many parts of the world. Research
 * it can be work with command instead of start button
 * Stop chatGPT talking with a command (ALT+SHIFT+L)
 * Support turkish language
+* Add talking avatar D-ID
 
 ## Recommendations
 * Detect falling of en elderly
